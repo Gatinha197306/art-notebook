@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T21:00:35.325341+00:00",
+  "updated": "2026-12-18T20:59:24.456207+00:00",
   "shows": [],
   "report": [
     {
@@ -40,12 +40,12 @@
     {
       "museum": "ヨックモックミュージアム",
       "found": 0,
-      "status": "no structured exhibitions found"
+      "status": "<urlopen error timed out>"
     },
     {
       "museum": "竹久夢二美術館",
       "found": 0,
-      "status": "no structured exhibitions found"
+      "status": "<urlopen error timed out>"
     },
     {
       "museum": "横浜美術館",
